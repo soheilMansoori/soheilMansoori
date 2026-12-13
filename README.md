@@ -13,11 +13,6 @@ Feel free to explore my projects and let's connect!
 # 💡 A little more about me...
 
 ```javascript
-/**
- * 🚀 Developer Profile Configuration
- * Backend-focused with a strong Full-Stack foundation
- */
-
 const soheilMansouri = {
   pronouns: "He" | "Him",
   aboutMe: "Backend Engineer who builds scalable APIs, optimizes databases, and turns complex business logic into clean, maintainable code.",
