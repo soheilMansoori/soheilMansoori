@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Hi there! I'm **Soheil Mansouri**, a passionate **Backend Developer** with a strong Full-Stack foundation. 
+Hi there! I'm **Soheil Mansoori**, a passionate **Backend Developer** with a strong Full-Stack foundation. 
 
 While I have deep expertise in JavaScript technologies (React, Next.js, Node.js, TypeScript, MongoDB), I have recently shifted my primary focus to the backend world. I am currently expanding my skill set with **Python**, specializing in **FastAPI** and modern backend tooling. 
 
@@ -13,7 +13,7 @@ Feel free to explore my projects and let's connect!
 # 💡 A little more about me...
 
 ```javascript
-const soheilMansouri = {
+const soheilMansoori = {
   pronouns: "He" | "Him",
   aboutMe: "Backend Engineer who builds scalable APIs, optimizes databases, and turns complex business logic into clean, maintainable code.",
   location: "Karaj, Iran",
